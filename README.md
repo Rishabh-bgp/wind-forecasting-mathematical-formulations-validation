@@ -14,6 +14,8 @@ R. Aryan and Manimozhi I, "Mathematical formulations, optimization, and statisti
 
 **Hybrid deep learning: equations to code** is the reference implementation of my paper on the mathematical formulations and statistical validation of hybrid deep learning models for wind speed forecasting. The paper proposes a unified **mathematical formulation** of six wind speed forecasting models (ANN, LSTM, SVM/SVR, ARIMA–ANN, CNN–BiLSTM and CNN–BiLSTM–Attention). It covers layer equations, LSTM gates, soft attention, MSE loss, backpropagation through time, Adam updates, and optimizer and learning-rate studies. It also sets out a full **statistical validation** toolkit: Ljung–Box, Shapiro–Wilk, Breusch–Pagan and Diebold–Mariano.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 Code that maps one-to-one onto the paper's equations:
